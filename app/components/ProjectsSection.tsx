@@ -119,7 +119,7 @@ export default function ProjectsSection() {
   ];
 
   return (
-    <section id="projects" className="py-20 pb-32 border-b border-[#E8E2D5] bg-[#FAF7F2]/80 backdrop-blur-sm relative">
+    <section id="projects" className="py-20 pb-32 border-b border-[#E8E2D5] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">

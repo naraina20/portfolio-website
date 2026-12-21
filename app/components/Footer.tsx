@@ -3,7 +3,7 @@ import { ArrowUp, Heart } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-[#FAF7F2] border-t border-[#E8E2D5] py-12 text-xs text-stone-500">
+    <footer className="relative z-10 w-full border-t border-[#E8E2D5] py-12 text-xs text-stone-500">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
         <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6 text-center sm:text-left">
           <span className="font-semibold text-stone-800">

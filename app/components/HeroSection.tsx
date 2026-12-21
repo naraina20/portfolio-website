@@ -1,47 +1,19 @@
-"use client";
-
-import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
   Download,
-  ExternalLink,
   Terminal,
-  Cpu,
-  Layers,
-  Zap,
   ShieldCheck,
   ArrowDown,
   Sparkles,
 } from "lucide-react";
+import HeroRotatingTagline from "./HeroRotatingTagline";
 
 export default function HeroSection() {
-  const dynamicPhrases = [
-    "AI Based Webapp Development",
-    "Full Stack Development",
-    "Django Development",
-    "MERN Web Development",
-  ];
-
-  const [phraseIndex, setPhraseIndex] = useState(0);
-  const [fadeState, setFadeState] = useState<"in" | "out">("in");
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setFadeState("out");
-      setTimeout(() => {
-        setPhraseIndex((prev) => (prev + 1) % dynamicPhrases.length);
-        setFadeState("in");
-      }, 350);
-    }, 2800);
-
-    return () => clearInterval(interval);
-  }, [dynamicPhrases.length]);
-
   return (
     <section
       id="about"
-      className="relative pt-12 pb-20 md:pt-16 md:pb-28 overflow-visible border-b border-[#E8E2D5] bg-[#FAF7F2]/80 backdrop-blur-sm"
+      className="relative pt-12 pb-20 md:pt-16 md:pb-28 overflow-visible border-b border-[#E8E2D5]"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Top Minimal Pill */}
@@ -65,14 +37,7 @@ export default function HeroSection() {
               <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-stone-500">
                 Specialized In:
               </span>
-              <span
-                className={`inline-block font-mono text-sm sm:text-base font-extrabold text-amber-800 bg-amber-100/70 border border-amber-300 px-3 py-1 rounded-lg transition-all duration-300 ${fadeState === "in"
-                    ? "opacity-100 translate-y-0 scale-100"
-                    : "opacity-0 -translate-y-1 scale-95"
-                  }`}
-              >
-                {dynamicPhrases[phraseIndex]}
-              </span>
+              <HeroRotatingTagline />
             </div>
 
             <p className="text-base sm:text-lg text-stone-600 font-normal leading-relaxed">

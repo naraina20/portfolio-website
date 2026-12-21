@@ -1,18 +1,13 @@
-"use client";
-
-import { useState } from "react";
 import Image from "next/image";
 import {
   Mail,
   Phone,
   MapPin,
   MessageSquare,
-  Copy,
-  Check,
-  Send,
   Sparkles,
   ArrowUpRight,
 } from "lucide-react";
+import CopyButton from "./CopyButton";
 
 function GithubIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
@@ -32,22 +27,8 @@ function GithubIcon({ className = "w-4 h-4" }: { className?: string }) {
 }
 
 export default function ContactSection() {
-  const [copiedEmail, setCopiedEmail] = useState(false);
-  const [copiedPhone, setCopiedPhone] = useState(false);
-
-  const copyToClipboard = (text: string, type: "email" | "phone") => {
-    navigator.clipboard.writeText(text);
-    if (type === "email") {
-      setCopiedEmail(true);
-      setTimeout(() => setCopiedEmail(false), 2000);
-    } else {
-      setCopiedPhone(true);
-      setTimeout(() => setCopiedPhone(false), 2000);
-    }
-  };
-
   return (
-    <section id="contact" className="py-24 border-b border-[#E8E2D5] bg-[#FAF7F2]/80 backdrop-blur-sm relative">
+    <section id="contact" className="py-24 border-b border-[#E8E2D5] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-amber-300 bg-amber-50 text-amber-900 text-xs font-semibold mb-3">
@@ -87,14 +68,7 @@ export default function ContactSection() {
                     <div className="p-2 rounded-xl bg-amber-100/70 text-amber-800">
                       <Mail className="w-4 h-4" />
                     </div>
-                    <button
-                      type="button"
-                      onClick={() => copyToClipboard("narainad308@gmail.com", "email")}
-                      className="p-1.5 rounded-md hover:bg-stone-200 text-stone-500 hover:text-stone-800 text-xs flex items-center gap-1 transition-colors"
-                      title="Copy email"
-                    >
-                      {copiedEmail ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
-                    </button>
+                    <CopyButton text="narainad308@gmail.com" label="Copy email" />
                   </div>
                   <div>
                     <p className="text-xs text-stone-500 font-medium">Email Address</p>
@@ -113,14 +87,7 @@ export default function ContactSection() {
                     <div className="p-2 rounded-xl bg-emerald-100 text-emerald-800">
                       <Phone className="w-4 h-4" />
                     </div>
-                    <button
-                      type="button"
-                      onClick={() => copyToClipboard("+919468579471", "phone")}
-                      className="p-1.5 rounded-md hover:bg-stone-200 text-stone-500 hover:text-stone-800 text-xs flex items-center gap-1 transition-colors"
-                      title="Copy phone number"
-                    >
-                      {copiedPhone ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
-                    </button>
+                    <CopyButton text="+919468579471" label="Copy phone number" />
                   </div>
                   <div>
                     <p className="text-xs text-stone-500 font-medium">WhatsApp / Phone</p>

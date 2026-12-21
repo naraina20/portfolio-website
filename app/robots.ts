@@ -6,7 +6,8 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://narayan-dewasi.dev/sitemap.xml",
+    sitemap: "https://bodhixtech.in/sitemap.xml",
+    host: "https://bodhixtech.in",
   };
 }
 
