@@ -12,19 +12,14 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#FAF7F2",
     icons: [
       {
-        src: "/favicon-bodhixtech.ico",
-        sizes: "32x32",
+        src: "/favicon.png",
+        sizes: "576x576",
+        type: "image/png",
+      },
+      {
+        src: "/favicon.ico",
+        sizes: "48x48 96x96 144x144 256x256",
         type: "image/x-icon",
-      },
-      {
-        src: "/favicon-192x192.png",
-        sizes: "192x192",
-        type: "image/png",
-      },
-      {
-        src: "/favicon-512x512.png",
-        sizes: "512x512",
-        type: "image/png",
       },
     ],
   };
