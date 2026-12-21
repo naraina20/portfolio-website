@@ -23,16 +23,19 @@ const SITE_URL = "https://bodhixtech.in";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Narayan Dewasi | AI Systems & Backend Engineer — BodhiXTech",
+    default: "Narayan Dewasi | GenAI Full Stack Developer — BodhiXTech",
     template: "%s | Narayan Dewasi — BodhiXTech",
   },
   description:
-    "Narayan Dewasi (bodhixtech.in) — AI Systems, Backend & Full Stack Engineer in Pune, India. Building production RAG, LangGraph agents, Django, FastAPI & Next.js apps.",
+    "Narayan Dewasi (bodhixtech.in) — GenAI Full Stack Developer in Pune, India. Building production RAG, LangGraph agents, Django, FastAPI, Next.js & backend systems.",
   keywords: [
     "Narayan Dewasi",
     "Narayan Dewasi Portfolio",
     "BodhiXTech",
     "bodhixtech.in",
+    "GenAI Full Stack Developer",
+    "Generative AI Developer",
+    "GenAI Developer Pune",
     "AI Systems Engineer",
     "Backend Developer",
     "Full Stack Developer",
@@ -81,15 +84,15 @@ export const metadata: Metadata = {
     alternateLocale: ["en_US"],
     url: SITE_URL,
     siteName: "BodhiXTech | Narayan Dewasi",
-    title: "Narayan Dewasi | AI Systems & Backend Engineer — BodhiXTech",
+    title: "Narayan Dewasi | GenAI Full Stack Developer — BodhiXTech",
     description:
-      "Portfolio of Narayan Dewasi (bodhixtech.in). 3+ years building high-throughput Django & FastAPI backends, Next.js full-stack apps, production RAG pipelines, and LangGraph multi-agent workflows.",
+      "Portfolio of Narayan Dewasi (bodhixtech.in), GenAI Full Stack Developer. 3+ years building high-throughput Django & FastAPI backends, Next.js apps, RAG pipelines, and LangGraph multi-agent workflows.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Narayan Dewasi | AI Systems & Backend Engineer — BodhiXTech",
+    title: "Narayan Dewasi | GenAI Full Stack Developer — BodhiXTech",
     description:
-      "AI Systems, Backend & Full Stack Engineer (bodhixtech.in). Specialized in Django, FastAPI, Next.js, RAG pipelines & LangGraph multi-agent workflows.",
+      "GenAI Full Stack Developer (bodhixtech.in). Specialized in Django, FastAPI, Next.js, RAG pipelines & LangGraph multi-agent workflows.",
     creator: "@naraina20",
   },
   robots: {
@@ -128,7 +131,7 @@ export default function RootLayout({
         "@type": "ProfilePage",
         "@id": `${SITE_URL}/#profilepage`,
         url: SITE_URL,
-        name: "Narayan Dewasi | AI Systems & Backend Engineer — BodhiXTech",
+        name: "Narayan Dewasi | GenAI Full Stack Developer — BodhiXTech",
         isPartOf: { "@id": `${SITE_URL}/#website` },
         mainEntity: { "@id": `${SITE_URL}/#person` },
       },
@@ -137,7 +140,7 @@ export default function RootLayout({
         "@id": `${SITE_URL}/#person`,
         name: "Narayan Dewasi",
         alternateName: ["BodhiXTech", "naraina20"],
-        jobTitle: "AI Systems, Backend & Full Stack Engineer",
+        jobTitle: "GenAI Full Stack Developer",
         description:
           "AI Systems & Backend Engineer with 3+ years of experience building high-throughput Django/FastAPI APIs, Next.js & MERN applications, production RAG pipelines, and stateful LangGraph multi-agent workflows.",
         url: SITE_URL,

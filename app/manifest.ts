@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Narayan Dewasi | AI Systems & Backend Engineer — BodhiXTech",
+    name: "Narayan Dewasi | GenAI Full Stack Developer — BodhiXTech",
     short_name: "BodhiXTech",
     description:
-      "Portfolio of Narayan Dewasi (bodhixtech.in), AI Systems, Backend & Full Stack Engineer in Pune, India.",
+      "Portfolio of Narayan Dewasi (bodhixtech.in), GenAI Full Stack Developer in Pune, India.",
     start_url: "/",
     display: "standalone",
     background_color: "#FAF7F2",

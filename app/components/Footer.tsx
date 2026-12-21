@@ -10,7 +10,7 @@ export default function Footer() {
             Narayan Dewasi
           </span>
           <span className="hidden sm:inline-block text-stone-300">&bull;</span>
-          <span>AI Systems &amp; Backend Engineer &bull; Pune, India</span>
+          <span>GenAI Full Stack Developer &bull; Pune, India</span>
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-6">

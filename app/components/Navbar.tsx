@@ -4,7 +4,7 @@ import MobileNavMenu from "./MobileNavMenu";
 
 export default function Navbar() {
   const resumeViewUrl =
-    "https://1drv.ms/b/c/e14b4d42bee1fb46/IQAljPNRUrykSaMHTxmFiVFzAec0B0pegQSKqkp81dK36as?e=ccC1xO";
+    "https://1drv.ms/b/c/e14b4d42bee1fb46/IQB_st1JWtixRq2vEMxdrGMVAQs-oKcB6rI0G7MXYQI3sDo?e=LWnCnl";
   const resumeDownloadUrl = `${resumeViewUrl}&download=1`;
 
   const navLinks = [
@@ -30,7 +30,7 @@ export default function Navbar() {
             </span>
             <span className="text-xs text-stone-500 flex items-center gap-1.5 font-medium">
               <span className="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              AI &amp; Backend Engineer &bull; Full Stack &amp; UI Systems
+              GenAI Full Stack Developer &bull; AI &amp; Backend Systems
             </span>
           </div>
         </Link>
@@ -57,8 +57,8 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 pl-3.5 pr-2.5 py-2 text-xs font-semibold text-[#1C1917] hover:bg-[#F3EFE6] transition-colors active:scale-95"
-              title="Download Resume directly"
-              aria-label="Download Resume directly"
+              title="Download GenAI Full Stack Developer Resume (Narayan_fsd_resume.pdf)"
+              aria-label="Download GenAI Full Stack Developer Resume"
             >
               <Download className="w-3.5 h-3.5 text-amber-600" />
               <span>Resume</span>

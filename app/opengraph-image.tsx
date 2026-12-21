@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Narayan Dewasi | AI Systems & Backend Engineer — bodhixtech.in";
+  "Narayan Dewasi | GenAI Full Stack Developer — bodhixtech.in";
 
 export const size = {
   width: 1200,
@@ -107,7 +107,7 @@ export default function Image() {
               flexWrap: "wrap",
             }}
           >
-            AI Systems, Backend &amp; Full Stack Engineer
+            GenAI Full Stack Developer
           </div>
           <div
             style={{

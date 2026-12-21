@@ -19,7 +19,7 @@ export default function HeroSection() {
         {/* Top Minimal Pill */}
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-amber-300 bg-amber-50/90 text-amber-900 text-xs font-semibold mb-6 shadow-2xs">
           <Sparkles className="w-3.5 h-3.5 text-amber-600" />
-          <span>AI &amp; Backend Systems &bull; Full Stack &bull; 3+ Years Experience</span>
+          <span>GenAI Full Stack Developer &bull; AI &amp; Backend Systems &bull; 3+ Years</span>
         </div>
 
         {/* Main Grid */}
@@ -41,8 +41,8 @@ export default function HeroSection() {
             </div>
 
             <p className="text-base sm:text-lg text-stone-600 font-normal leading-relaxed">
-              I&apos;m <span className="font-semibold text-[#1C1917]">Narayan Dewasi</span>, an AI &amp; Backend Engineer
-              with deep Full Stack and UI expertise. Specializing in autonomous multi-agent pipelines (LangGraph),
+              I&apos;m <span className="font-semibold text-[#1C1917]">Narayan Dewasi</span>, a GenAI Full Stack Developer
+              with deep AI, Backend, and UI expertise. Specializing in autonomous multi-agent pipelines (LangGraph),
               ridiculously fast Django &amp; MERN applications, and clean, intuitive user interfaces. Known for
               first-principles problem solving and shipping reliable, end-to-end software.
             </p>
@@ -76,12 +76,12 @@ export default function HeroSection() {
               {/* Merged Split Resume Button (Download + View in New Tab) */}
               <div className="inline-flex items-center rounded-xl border border-[#D5CEBF] bg-white/90 shadow-sm hover:border-stone-400 transition-all overflow-hidden">
                 <a
-                  href="https://1drv.ms/b/c/e14b4d42bee1fb46/IQAljPNRUrykSaMHTxmFiVFzAec0B0pegQSKqkp81dK36as?e=ccC1xO&download=1"
+                  href="https://1drv.ms/b/c/e14b4d42bee1fb46/IQB_st1JWtixRq2vEMxdrGMVAQs-oKcB6rI0G7MXYQI3sDo?e=LWnCnl&download=1"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 pl-5 pr-3 py-3.5 text-sm font-semibold text-[#1C1917] hover:bg-[#F3EFE6] transition-colors active:scale-95"
-                  title="Download Resume directly"
-                  aria-label="Download Resume directly"
+                  title="Download GenAI Full Stack Developer Resume (Narayan_fsd_resume.pdf)"
+                  aria-label="Download GenAI Full Stack Developer Resume"
                 >
                   <Download className="w-4 h-4 text-amber-700" />
                   <span>Download Resume</span>
